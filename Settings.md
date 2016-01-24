@@ -51,6 +51,21 @@ Goose의 JSON모듈에 가서 `JSON만들기`버튼을 누릅니다. 다음과 �
 ```
 값에대한 셜명은 다음 항목에서 참고하세요.
 
+##### meta
+
+app의 `<head/>`엘리먼트에서 사용되는 값들을 설정하는 값들입니다. 주로 어떤 사이트인지 설명을 기록하는 메타데이터들이므로 검색사이트(구글, 네이버, 다음)에 노출되려면 메타데이터들을 꼼꼼하게 입력해야 합니다.
+
+
+
+| 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|
+| title | string | First Gallery | 사이트 제목 |
+| author | string | redgoose | 사이트 저작자 이름 |
+| keyword | string | gallery | 사이트 키워드 |
+| headerKey | string | goose |  |
+
+
+
 
 ### make index.user.php
 
