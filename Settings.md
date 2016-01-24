@@ -55,16 +55,63 @@ Goose의 JSON모듈에 가서 `JSON만들기`버튼을 누릅니다. 다음과 �
 
 app의 `<head/>`엘리먼트에서 사용되는 값들을 설정하는 값들입니다. 주로 어떤 사이트인지 설명을 기록하는 메타데이터들이므로 검색사이트(구글, 네이버, 다음)에 노출되려면 메타데이터들을 꼼꼼하게 입력해야 합니다.
 
-
-
 | 이름 | 타입 | 값 | 설명 |
 |-----|-----|-----|-----|
 | title | string | First Gallery | 사이트 제목 |
 | author | string | redgoose | 사이트 저작자 이름 |
 | keyword | string | gallery | 사이트 키워드 |
-| headerKey | string | goose |  |
+| headerKey | string | goose | 비동기 통신을 위한 key |
 
+##### header
 
+페이지의 상단 영역에서 사용되는 값들을 설정합니다.
+
+| 그룹 | 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|-----|
+| h1 | name | string | First Gallery | 사이트 제목 |
+| h1 | url | string | / | 로고를 클릭하면 이동하는 페이지 주소 |
+| h1 | image | string | ./images/img-logo.png | 로고 이미지 경로 |
+
+##### article
+
+글 본문에 대한 설정값들입니다.
+
+| 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|
+| type | string | markdown | 본문 문서타입 (markdown,text,html) |
+| updateHit | boolean | true | 조회수 업데이트 기능 |
+| updateLike | boolean | true | 좋아요 기능 |
+| cookiePrefix | string | goose- | 좋아요와 조회수 중복체크를 위한 쿠키값 prefix값 |
+
+##### srl
+
+app과 goose의 모듈 데이터 연결을 위한 고유번호(srl)값 설정입니다.
+
+| 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|
+| json_gnb | int | 3 | 네비게이션 트리 json모듈의 srl 값입니다. 이 값은 navigation 섹션에서 만든 json데이터의 srl값으로 수정해주세요. |
+| app | int | 2 | 출력되는 APP모듈의 srl값입니다. [Make APP](https://github.com/goose-dev/app-first-gallery/wiki/Make-datas#make-nest) 섹션에서 만들었던 APP의 srl번로호 수정해주세요. |
+
+##### string
+
+기타 여러곳에서 사용되는 문자 값입니다.
+
+| 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|
+| copyright | string | Copyright 2016 Redgoose. All right reserved. | 하단 카피라이트의 문구입니다. |
+| intro_title | string | Newstest | APP 첫페이지의 목록의 제목입니다. |
+
+##### index
+
+APP의 글 목록에 관한 설정값들입니다.
+
+| 그룹 | 이름 | 타입 | 값 | 설명 |
+|-----|-----|-----|-----|-----|
+| count | newstest | int | 10 | 첫페이지에서 한페이지에 출력되는 글 갯수입니다. |
+| count | nest | int | 10 | 특정 둥지에서 한페이지에 출력되는 글 갯수입니다. |
+| count | pageScale | int | 4 | 페이지 네비게이션에서 페이지 번호의 갯수입니다. 다음 `print_paginate` 항목이 켜져있으면 의미가 있는 값입니다. |
+|  | print_paginate | boolean | false | 목록 아래에 페이지 네비게이션을 노출합니다. |
+|  | print_moreitem | boolean | true | 목록 아래에 더보기 버튼을 노출합니다. |
 
 
 ### make index.user.php
