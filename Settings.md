@@ -36,8 +36,7 @@ Goose의 JSON모듈에 가서 `JSON만들기`버튼을 누릅니다. 다음과 �
      },
      "string": {
           "copyright": "Copyright 2016 Redgoose. All right reserved.",
-          "intro_title": "Newstest",
-          "foo": "bar"
+          "intro_title": "Newstest"
      },
      "index": {
           "count": {
