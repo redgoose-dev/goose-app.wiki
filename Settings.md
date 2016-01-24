@@ -9,6 +9,46 @@ App이 돌아갈 수 있도록 Goose에 있는 설정과 맞춰줘야할 필요�
 앱에대한 대부분의 설정은 이 섹션에 있는 preference 데이터에서 저장됩니다.  
 Goose의 JSON모듈에 가서 `JSON만들기`버튼을 누릅니다. 다음과 같은 json소스를 복사해서 `get source`버튼을 누르면 소스를 입력할 수 있는 창이 뜨는데 복사한 json소스를 붙여넣기 합니다.
 ```
+{
+     "meta": {
+          "title": "First Gallery",
+          "author": "redgoose",
+          "keywords": "gallery",
+          "description": "first gallery",
+          "headerKey": "goose"
+     },
+     "header": {
+          "h1": {
+               "name": "First Gallery",
+               "url": "/",
+               "image": "./images/img-logo.png"
+          }
+     },
+     "article": {
+          "type": "markdown",
+          "updateHit": true,
+          "updateLike": true,
+          "cookiePrefix": "goose-"
+     },
+     "srl": {
+          "json_gnb": 6,
+          "app": 2
+     },
+     "string": {
+          "copyright": "Copyright 2016 Redgoose. All right reserved.",
+          "intro_title": "Newstest",
+          "foo": "bar"
+     },
+     "index": {
+          "count": {
+               "newstest": 10,
+               "nest": 10,
+               "pageScale": 4
+          },
+          "print_paginate": false,
+          "print_moreitem": true
+     }
+}
 ```
 값에대한 셜명은 다음 항목에서 참고하세요.
 
@@ -35,4 +75,3 @@ $srl_json_pref = 5;
 ```
 
 index.user.php 소스에서 `$srl_json_pref`값은 goose 관리자에서 json모듈의 srl값을 지정해주시면 됩니다.
-
