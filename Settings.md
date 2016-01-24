@@ -92,7 +92,7 @@ app과 goose의 모듈 데이터 연결을 위한 고유번호(srl)값 설정입
 
 | 이름 | 타입 | 값 | 설명 |
 |-----|-----|-----|-----|
-| json_gnb | int | 3 | 네비게이션 트리 json모듈의 srl 값입니다. 이 값은 [insert navigation tree](https://github.com/goose-dev/app-first-gallery/wiki/Settings/_edit#insert-navigation-tree) 섹션에서 만든 json데이터의 srl값으로 수정해주세요. |
+| json_gnb | int | 3 | 네비게이션 트리 json모듈의 srl 값입니다. 이 값은 [insert navigation tree](https://github.com/goose-dev/app-first-gallery/wiki/Settings#insert-navigation-tree) 섹션에서 만든 json데이터의 srl값으로 수정해주세요. |
 | app | int | 2 | 출력되는 APP모듈의 srl값입니다. [Make APP](https://github.com/goose-dev/app-first-gallery/wiki/Make-datas#make-nest) 섹션에서 만들었던 APP의 srl번로호 수정해주세요. |
 
 ##### string
