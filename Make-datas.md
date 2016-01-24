@@ -1,10 +1,8 @@
-# Make data
-
 갤러리에 출력할 사진을 올리기 위하여 둥지를 만들고 사진을 몇장 올려둡니다.  
 분류를 이용하면 효과적으로 사진들을 관리할 수 있습니다.
 
 
-## Make APP
+### Make APP
 
 둥지모듈 `http://{GOOSE}/nest/index/`에 들어가서 `APP목록` 버튼을 눌러 APP을 만들고 srl번호를 기억해둡니다.
 
@@ -12,7 +10,7 @@ APP 수정이나 삭제버튼을 누르면 이동되는 url주소에서 끝에 �
 ex) `http://{GOOSE}/goose/app/modify/{srl}/`
 
 
-## Make Nest
+### Make Nest
 
 둥지 모듈에서 둥지를 만듭니다. 둥지 만들기 페이지에서 다음과 같은 설정을 주의해주면 됩니다.
 
@@ -23,7 +21,7 @@ ex) `http://{GOOSE}/goose/app/modify/{srl}/`
 * `썸네일 축소방식`항목은 `리사이즈(가로기준)` 값으로 체크하는것을 권장합니다.
 
 
-## Insert Article
+### Insert Article
 
 둥지를 만들었으면 목록에서 만든 둥지에 들어가 사진들을 몇장 올려봅니다.  
 이미지를 올리고 썸네일 이미지는 꼭 만듭니다.
