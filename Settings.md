@@ -8,6 +8,9 @@ App이 돌아갈 수 있도록 Goose에 있는 설정과 맞춰줘야할 필요�
 
 앱에대한 대부분의 설정은 이 섹션에 있는 preference 데이터에서 저장됩니다.  
 Goose의 JSON모듈에 가서 `JSON만들기`버튼을 누릅니다. 다음과 같은 json소스를 복사해서 `get source`버튼을 누르면 소스를 입력할 수 있는 창이 뜨는데 복사한 json소스를 붙여넣기 합니다.
+
+이 데이터의 srl값을 확인하여 [make index.user.php](https://github.com/goose-dev/app-first-gallery/wiki/Settings#make-indexuserphp) 섹션에서 수정해주셔야 합니다.
+
 ```
 {
      "meta": {
@@ -89,7 +92,7 @@ app과 goose의 모듈 데이터 연결을 위한 고유번호(srl)값 설정입
 
 | 이름 | 타입 | 값 | 설명 |
 |-----|-----|-----|-----|
-| json_gnb | int | 3 | 네비게이션 트리 json모듈의 srl 값입니다. 이 값은 navigation 섹션에서 만든 json데이터의 srl값으로 수정해주세요. |
+| json_gnb | int | 3 | 네비게이션 트리 json모듈의 srl 값입니다. 이 값은 [insert navigation tree](https://github.com/goose-dev/app-first-gallery/wiki/Settings/_edit#insert-navigation-tree) 섹션에서 만든 json데이터의 srl값으로 수정해주세요. |
 | app | int | 2 | 출력되는 APP모듈의 srl값입니다. [Make APP](https://github.com/goose-dev/app-first-gallery/wiki/Make-datas#make-nest) 섹션에서 만들었던 APP의 srl번로호 수정해주세요. |
 
 ##### string
@@ -114,6 +117,11 @@ APP의 글 목록에 관한 설정값들입니다.
 |  | print_moreitem | boolean | true | 목록 아래에 더보기 버튼을 노출합니다. |
 
 
+### insert navigation tree
+
+...
+
+
 ### make index.user.php
 
 먼저 app과 goose의 경로를 설정하도록 App의 루트경로에 `index.user.php` 파일을 만들어서 다음과 같은 내용을 만들어줍니다.
@@ -135,4 +143,4 @@ define('DEBUG', true);
 $srl_json_pref = 5;
 ```
 
-index.user.php 소스에서 `$srl_json_pref`값은 goose 관리자에서 json모듈의 srl값을 지정해주시면 됩니다.
+index.user.php 소스에서 `$srl_json_pref`값은 [insert preference](https://github.com/goose-dev/app-first-gallery/wiki/Settings#insert-preference) 섹션에서 등록한 json모듈의 데이터의 srl값으로 수정해주세요.
