@@ -197,13 +197,6 @@ goose의 컨텐츠를 불러오는 링크의 규칙은 다음과 같으며 아�
 
 
 
-### Make page
-
-일반 페이지를 추가하려면 `{APP}/pages/page/` 경로에서 html파일을 만들어주면 됩니다. 그리고 링크는 `{APP}/page/{filename}/`형식으로 링크를 사용할 수 있습니다.  
-about.html 파일이 예제로 만들어져 있으니 소스를 참고하여 원하는 페이지를 만드시길 바랍니다.
-
-
-
 ### make index.user.php
 
 먼저 app과 goose의 경로를 설정하도록 App의 루트경로에 `index.user.php` 파일을 만들어서 다음과 같은 내용을 만들어줍니다.
