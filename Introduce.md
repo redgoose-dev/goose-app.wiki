@@ -3,5 +3,13 @@
 
 다음은 위키의 섹션입니다.
 
-1. [Install](https://github.com/dev-goose/app-first-gallery/wiki/Install) : APP을 설치하는것에 대한 내용입니다.
-1. [Make datas](https://github.com/dev-goose/app-first-gallery/wiki/Make-datas) : 
+1. [Install](https://github.com/dev-goose/app-first-gallery/wiki/Install)  
+APP을 설치하는것에 대한 내용입니다.
+1. [Make datas](https://github.com/dev-goose/app-first-gallery/wiki/Make-datas)  
+데이터를 입력하는 것에 대한 섹션입니다.
+1. [Settings](https://github.com/dev-goose/app-first-gallery/wiki/Settings)  
+.....
+1. [Make pages](https://github.com/dev-goose/app-first-gallery/wiki/Make-page)  
+.....
+1. [Development](https://github.com/dev-goose/app-first-gallery/wiki/Development)  
+....
